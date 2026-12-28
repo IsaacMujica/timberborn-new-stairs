@@ -1,0 +1,748 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Log",
+        "Amount": 4
+      },
+      {
+        "Id": "Plank",
+        "Amount": 24
+      }
+    ],
+    "ScienceCost": 400,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": true,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "NewStairs.GrandStairs.Folktails",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "BlockObjectNavMeshSettingsSpec": {
+    "NoAutoWalls": false,
+    "GenerateFloorsOnStackable": false,
+    "EdgeGroups": [
+      {
+        "Cost": 1.0,
+        "Group": {
+          "UseGroup": false,
+          "GroupName": ""
+        },
+        "IsPath": true,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": -1,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": -1,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 2,
+              "Y": -1,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 0,
+              "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 1,
+              "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 2,
+              "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 4.97,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": true,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 4.97,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": true,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 20.0,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": false,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 2,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 2,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 2,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 60.0,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": false,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 1,
+              "Z": 1
+            },
+            "End": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 1,
+              "Z": 1
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      }
+    ],
+    "UnblockedCoordinates": [],
+    "BlockedEdges": []
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 3,
+      "Y": 3,
+      "Z": 1
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": false,
+      "Coordinates": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "Paths",
+    "ToolOrder": 36,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.NewStairs.GrandStairs.DisplayName",
+    "DescriptionLocKey": "Building.NewStairs.GrandStairs.Description",
+    "FlavorDescriptionLocKey": "Building.NewStairs.GrandStairs.FlavorDescription",
+    "Icon": "Buildings/NewStairs/GrandStairs/GrandStairsIcon"
+  },
+  "BlockObjectWithPathRangeSpec": {},
+  "PathSpec": {
+    "MainPathCoordinates": {
+      "X": 1,
+      "Y": 0,
+      "Z": 0
+    }
+  },
+  "StackStairsSpec": {
+    "Flights": [
+      {
+        "Bottom": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Top": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Steps": [
+          {
+            "X": 1.5,
+            "Y": 0.5,
+            "Z": 0.0
+          },
+          {
+            "X": 1.5,
+            "Y": 0.95,
+            "Z": 0.0
+          },
+          {
+            "X": 1.5,
+            "Y": 2.03,
+            "Z": 0.5
+          },
+          {
+            "X": 1.5,
+            "Y": 2.4,
+            "Z": 0.5
+          },
+          {
+            "X": 0.55,
+            "Y": 2.4,
+            "Z": 0.5
+          },
+          {
+            "X": 0.55,
+            "Y": 2.03,
+            "Z": 0.5
+          },
+          {
+            "X": 0.55,
+            "Y": 0.95,
+            "Z": 1.0
+          },
+          {
+            "X": 0.55,
+            "Y": 0.5,
+            "Z": 1.0
+          }
+        ]
+      },
+      {
+        "Bottom": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Top": {
+          "X": 2,
+          "Y": 0,
+          "Z": 1
+        },
+        "Steps": [
+          {
+            "X": 1.5,
+            "Y": 0.5,
+            "Z": 0.0
+          },
+          {
+            "X": 1.5,
+            "Y": 0.95,
+            "Z": 0.0
+          },
+          {
+            "X": 1.5,
+            "Y": 2.03,
+            "Z": 0.5
+          },
+          {
+            "X": 1.5,
+            "Y": 2.4,
+            "Z": 0.5
+          },
+          {
+            "X": 2.45,
+            "Y": 2.4,
+            "Z": 0.5
+          },
+          {
+            "X": 2.45,
+            "Y": 2.03,
+            "Z": 0.5
+          },
+          {
+            "X": 2.45,
+            "Y": 0.95,
+            "Z": 1.0
+          },
+          {
+            "X": 2.45,
+            "Y": 0.5,
+            "Z": 1.0
+          }
+        ]
+      }
+    ],
+    "Places": [
+      {
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Position": {
+          "X": 0.55,
+          "Y": 0.5,
+          "Z": 0.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Position": {
+          "X": 1.5,
+          "Y": 0.5,
+          "Z": 0.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 0
+        },
+        "Position": {
+          "X": 2.45,
+          "Y": 0.5,
+          "Z": 0.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Position": {
+          "X": 0.55,
+          "Y": 0.5,
+          "Z": 1.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Position": {
+          "X": 1.5,
+          "Y": 0.5,
+          "Z": 1.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 1
+        },
+        "Position": {
+          "X": 2.45,
+          "Y": 0.5,
+          "Z": 1.0
+        }
+      }
+    ],
+    "Decorations": [],
+    "IsLast": false
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.0
+    ]
+  },
+  "Children": {
+    "#Finished": {
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 1.5,
+              "Y": 0.5,
+              "Z": 1.5
+            },
+            "Size": {
+              "X": 2.9,
+              "Y": 1.0,
+              "Z": 2.9
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      },
+      "Children": {
+        "#Body": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.Model"
+          }
+        },
+        "#Top": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.Top.Model"
+          }
+        }
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase3x3#nested": {
+          "BlueprintPath": "ConstructionBases/ConstructionBase3x3/ConstructionBase3x3.blueprint"
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.5,
+                  "Y": 0.5,
+                  "Z": 1.5
+                },
+                "Size": {
+                  "X": 2.9,
+                  "Y": 1.0,
+                  "Z": 2.9
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

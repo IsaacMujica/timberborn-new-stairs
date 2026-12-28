@@ -1,0 +1,446 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Log",
+        "Amount": 2
+      },
+      {
+        "Id": "Plank",
+        "Amount": 10
+      }
+    ],
+    "ScienceCost": 200,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": true,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "NewStairs.TurningStairs.IronTeeth",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "BlockObjectNavMeshSettingsSpec": {
+    "NoAutoWalls": false,
+    "GenerateFloorsOnStackable": false,
+    "EdgeGroups": [
+      {
+        "Cost": 1.0,
+        "Group": {
+          "UseGroup": false,
+          "GroupName": ""
+        },
+        "IsPath": true,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": -1,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": -1,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 0,
+              "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 1,
+              "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 3.99,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": true,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": true
+          }
+        ]
+      },
+      {
+        "Cost": 20.0,
+        "Group": {
+          "UseGroup": true,
+          "GroupName": "NewStairs"
+        },
+        "IsPath": false,
+        "AddedEdges": [
+          {
+            "Start": {
+              "X": 0,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 1,
+              "Z": 0
+            },
+            "End": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": true
+          }
+        ]
+      }
+    ],
+    "UnblockedCoordinates": [],
+    "BlockedEdges": []
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 2,
+      "Y": 2,
+      "Z": 1
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      },
+      {
+        "MatterBelow": "GroundOrStackable",
+        "Occupations": "Bottom, Top, Corners, Path, Middle",
+        "Stackable": "BlockObject",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": false,
+      "Coordinates": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "Paths",
+    "ToolOrder": 31,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.NewStairs.TurningStairs.DisplayName",
+    "DescriptionLocKey": "Building.NewStairs.TurningStairs.Description",
+    "FlavorDescriptionLocKey": "Building.NewStairs.TurningStairs.FlavorDescription",
+    "Icon": "Buildings/NewStairs/TurningStairs/TurningStairsIcon"
+  },
+  "BlockObjectWithPathRangeSpec": {},
+  "PathSpec": {
+    "MainPathCoordinates": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0
+    }
+  },
+  "StackStairsSpec": {
+    "Flights": [
+      {
+        "Bottom": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Top": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Steps": [
+          {
+            "X": 0.54,
+            "Y": 0.27,
+            "Z": 0.0
+          },
+          {
+            "X": 0.54,
+            "Y": 0.5,
+            "Z": 0.0
+          },
+          {
+            "X": 0.54,
+            "Y": 1.45,
+            "Z": 0.5
+          },
+          {
+            "X": 0.54,
+            "Y": 1.68,
+            "Z": 0.5
+          },
+          {
+            "X": 1.46,
+            "Y": 1.68,
+            "Z": 0.5
+          },
+          {
+            "X": 1.46,
+            "Y": 1.45,
+            "Z": 0.5
+          },
+          {
+            "X": 1.46,
+            "Y": 0.5,
+            "Z": 1.0
+          },
+          {
+            "X": 1.46,
+            "Y": 0.27,
+            "Z": 1.0
+          }
+        ]
+      }
+    ],
+    "Places": [
+      {
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Position": {
+          "X": 0.54,
+          "Y": 0.27,
+          "Z": 0.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Position": {
+          "X": 1.46,
+          "Y": 0.27,
+          "Z": 0.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Position": {
+          "X": 0.54,
+          "Y": 0.27,
+          "Z": 1.0
+        }
+      },
+      {
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Position": {
+          "X": 1.46,
+          "Y": 0.27,
+          "Z": 1.0
+        }
+      }
+    ],
+    "Decorations": [],
+    "IsLast": false
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.0
+    ]
+  },
+  "Children": {
+    "#Finished": {
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 1.0,
+              "Y": 0.5,
+              "Z": 1.0
+            },
+            "Size": {
+              "X": 1.9,
+              "Y": 1.0,
+              "Z": 1.9
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      },
+      "Children": {
+        "#Body": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TurningStairs/TurningStairs.IronTeeth.Model"
+          }
+        },
+        "#Top": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TurningStairs/TurningStairs.IronTeeth.Top.Model"
+          }
+        }
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase2x2#nested": {
+          "BlueprintPath": "ConstructionBases/ConstructionBase2x2/ConstructionBase2x2.blueprint"
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TurningStairs/TurningStairs.IronTeeth.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.0,
+                  "Y": 0.5,
+                  "Z": 1.0
+                },
+                "Size": {
+                  "X": 1.9,
+                  "Y": 1.0,
+                  "Z": 1.9
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

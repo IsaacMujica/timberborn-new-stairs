@@ -1,0 +1,16 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "Buildings.IronTeeth",
+    "Blueprints#append": [
+      "Buildings/NewStairs/TurningStairs/TurningStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/AlleyStairs/AlleyStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/CornerStairs/CornerStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/TowerStairs/TowerStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/GalleryStairs/GalleryStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/GrandStairs/GrandStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/SmallTrunkStairs/SmallTrunkStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/StairHouse/StairHouse.IronTeeth.blueprint"
+    ]
+  }
+}

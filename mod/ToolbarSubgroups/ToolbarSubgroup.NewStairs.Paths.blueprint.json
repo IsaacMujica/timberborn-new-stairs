@@ -1,0 +1,28 @@
+{
+  "ToolbarSubgroupSpec": {
+    "Id": "paths",
+    "ToolGroupId": "BlockObjectToolGroupSpec.Paths",
+    "TitleLocKey": "BetterToolbar.Type.paths",
+    "Order": 500,
+    "Buildings": [
+      "AlleyStairs.Folktails",
+      "AlleyStairs.IronTeeth",
+      "CornerStairs.Folktails",
+      "CornerStairs.IronTeeth",
+      "GalleryStairs.Folktails",
+      "GalleryStairs.IronTeeth",
+      "GrandStairs.Folktails",
+      "GrandStairs.IronTeeth",
+      "SmallTrunkStairs.Folktails",
+      "SmallTrunkStairs.IronTeeth",
+      "StairHouse.Folktails",
+      "StairHouse.IronTeeth",
+      "TowerStairs.Folktails",
+      "TowerStairs.IronTeeth",
+      "TrunkStairs.Folktails",
+      "TrunkStairs.IronTeeth",
+      "TurningStairs.Folktails",
+      "TurningStairs.IronTeeth"
+    ]
+  }
+}

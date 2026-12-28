@@ -1,0 +1,14 @@
+{
+  "Name": "New Stairs",
+  "Version": "0.1.1.2",
+  "Id": "LocalAI.NewStairs",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "Nine stairs that stack: every piece ends where the next one starts. For Folktails and Iron Teeth.",
+  "RequiredMods": [],
+  "OptionalMods": [
+    {
+      "Id": "LocalAI.TimberbornBetterToolbar",
+      "MinimumVersion": "0.6.8.0"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "Buildings.Folktails",
+    "Blueprints#append": [
+      "Buildings/NewStairs/TurningStairs/TurningStairs.Folktails.blueprint",
+      "Buildings/NewStairs/AlleyStairs/AlleyStairs.Folktails.blueprint",
+      "Buildings/NewStairs/CornerStairs/CornerStairs.Folktails.blueprint",
+      "Buildings/NewStairs/TowerStairs/TowerStairs.Folktails.blueprint",
+      "Buildings/NewStairs/GalleryStairs/GalleryStairs.Folktails.blueprint",
+      "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.blueprint",
+      "Buildings/NewStairs/SmallTrunkStairs/SmallTrunkStairs.Folktails.blueprint",
+      "Buildings/NewStairs/TrunkStairs/TrunkStairs.Folktails.blueprint",
+      "Buildings/NewStairs/StairHouse/StairHouse.Folktails.blueprint"
+    ]
+  }
+}

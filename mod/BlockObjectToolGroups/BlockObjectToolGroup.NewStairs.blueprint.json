@@ -1,0 +1,9 @@
+{
+  "BlockObjectToolGroupSpec": {
+    "Id": "NewStairs",
+    "Order": 2,
+    "NameLocKey": "NewStairs.ToolGroup",
+    "Icon": "Buildings/NewStairs/NewStairsGroupIcon",
+    "FallbackGroup": false
+  }
+}

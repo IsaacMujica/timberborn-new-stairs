@@ -1,0 +1,21 @@
+# One level with nothing on top keeps a way up and down, so that no beaver is left stranded: the game's own stairs on one tile, platforms on the others.
+# Inside most stairs: in below the front platform, up the Spiral Stairs, out over the platforms. Alley and Tower have no room for that: up from behind, out at the front.
+# With anything on top (after the semicolon): platforms only, because the game's stairs carry nothing. They keep what stands there on the same tiles and level.
+NewStairs.TurningStairs.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
+NewStairs.AlleyStairs.Folktails=Platform.Folktails*1x2+Stairs.Folktails@0,1,Cw0;Platform.Folktails*1x2
+NewStairs.CornerStairs.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
+NewStairs.TowerStairs.Folktails=Stairs.Folktails;Platform.Folktails
+NewStairs.GalleryStairs.Folktails=Platform.Folktails*2x3+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x3
+NewStairs.GrandStairs.Folktails=Platform.Folktails*3x3+SpiralStairs.Folktails@1,1,Cw180;Platform.Folktails*3x3
+NewStairs.SmallTrunkStairs.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
+NewStairs.StairHouse.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
+NewStairs.TrunkStairs.Folktails=TriplePlatform.Folktails*2x2
+NewStairs.TurningStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
+NewStairs.AlleyStairs.IronTeeth=Platform.IronTeeth*1x2+Stairs.IronTeeth@0,1,Cw0;Platform.IronTeeth*1x2
+NewStairs.CornerStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
+NewStairs.TowerStairs.IronTeeth=Stairs.IronTeeth;Platform.IronTeeth
+NewStairs.GalleryStairs.IronTeeth=Platform.IronTeeth*2x3+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x3
+NewStairs.GrandStairs.IronTeeth=Platform.IronTeeth*3x3+SpiralStairs.IronTeeth@1,1,Cw180;Platform.IronTeeth*3x3
+NewStairs.SmallTrunkStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
+NewStairs.StairHouse.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
+NewStairs.TrunkStairs.IronTeeth=TriplePlatform.IronTeeth*2x2
