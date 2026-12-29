@@ -9,8 +9,10 @@
       "Buildings/NewStairs/GalleryStairs/GalleryStairs.Folktails.blueprint",
       "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.blueprint",
       "Buildings/NewStairs/SmallTrunkStairs/SmallTrunkStairs.Folktails.blueprint",
+      "Buildings/NewStairs/PlainTrunkStairs/PlainTrunkStairs.Folktails.blueprint",
       "Buildings/NewStairs/TrunkStairs/TrunkStairs.Folktails.blueprint",
-      "Buildings/NewStairs/StairHouse/StairHouse.Folktails.blueprint"
+      "Buildings/NewStairs/StairHouse/StairHouse.Folktails.blueprint",
+      "Buildings/NewStairs/NewStairsRailing/NewStairsRailing.Folktails.blueprint"
     ]
   }
 }

@@ -8,6 +8,7 @@ NewStairs.TowerStairs.Folktails=Stairs.Folktails;Platform.Folktails
 NewStairs.GalleryStairs.Folktails=Platform.Folktails*2x3+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x3
 NewStairs.GrandStairs.Folktails=Platform.Folktails*3x3+SpiralStairs.Folktails@1,1,Cw180;Platform.Folktails*3x3
 NewStairs.SmallTrunkStairs.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
+NewStairs.PlainTrunkStairs.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
 NewStairs.StairHouse.Folktails=Platform.Folktails*2x2+SpiralStairs.Folktails@0,1,Cw180;Platform.Folktails*2x2
 NewStairs.TrunkStairs.Folktails=TriplePlatform.Folktails*2x2
 NewStairs.TurningStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
@@ -17,5 +18,9 @@ NewStairs.TowerStairs.IronTeeth=Stairs.IronTeeth;Platform.IronTeeth
 NewStairs.GalleryStairs.IronTeeth=Platform.IronTeeth*2x3+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x3
 NewStairs.GrandStairs.IronTeeth=Platform.IronTeeth*3x3+SpiralStairs.IronTeeth@1,1,Cw180;Platform.IronTeeth*3x3
 NewStairs.SmallTrunkStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
+NewStairs.PlainTrunkStairs.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
 NewStairs.StairHouse.IronTeeth=Platform.IronTeeth*2x2+SpiralStairs.IronTeeth@0,1,Cw180;Platform.IronTeeth*2x2
 NewStairs.TrunkStairs.IronTeeth=TriplePlatform.IronTeeth*2x2
+# A railing leaves nothing behind.
+NewStairs.Railing.Folktails=
+NewStairs.Railing.IronTeeth=

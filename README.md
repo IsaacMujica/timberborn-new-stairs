@@ -1,10 +1,12 @@
 # New Stairs
 
-New Stairs is a Timberborn mod with nine stairs that stack: every piece ends where the next one starts, so you need no platforms in between. Each has its own Folktails and Iron Teeth model.
+New Stairs is a Timberborn mod with ten stairs and a railing. The stairs stack: every piece ends where the next one starts, so you need no platforms in between. Each has its own Folktails and Iron Teeth model.
 
-[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io page](https://mod.io/g/timberborn/m/new-stairs) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
 
-![All nine stairs of both factions](pictures/01-all-stairs.jpg)
+![All ten stairs and the railing, Folktails](pictures/01-all-folktails.jpg)
+
+![All ten stairs and the railing, Iron Teeth](pictures/02-all-iron-teeth.jpg)
 
 ## What it does for players
 
@@ -18,14 +20,18 @@ New Stairs is a Timberborn mod with nine stairs that stack: every piece ends whe
 | Grand Stairs | 3x3x1 | 400 | One wide flight that splits left and right |
 | Stair House | 2x2x1 | 350 | Stairs inside walls, roof on the top piece only |
 | Trunk Stairs / Drum Stairs | 2x2x3 | 600 | Three levels in one piece, a way out on each |
-| Small Trunk Stairs / Small Drum Stairs | 2x2x1 | 250 | One level, nothing stacks on it |
+| Small Trunk Stairs / Small Drum Stairs | 2x2x1 | 250 | One level with leaves or a lid, no stairs on top |
+| Plain Small Trunk Stairs / Plain Small Drum Stairs | 2x2x1 | 250 | The same without leaves or a lid |
+| Railing | 1x1x1 | 100 | Closes the open edges of a platform or roof; beavers can still walk there |
 
 - Beavers walk on the steps, and can get off on every level.
-- Railings and roofs that would block the next flight disappear when you stack, and come back when you take the upper piece away.
+- Railings adapt: they open where a path joins or the next flight starts, and close where the floor ends.
+- Only the top Stair House wears the roof.
+- The coloured path line of a district follows the steps from floor to floor.
 - Any 1x1 decoration fits in the middle of the Trunk and Drum Stairs, tall and small.
 - Text in English and Spanish.
 
-![Stairs stacked three high](pictures/02-stacks.jpg)
+![Stairs stacked three high](pictures/03-stacks.jpg)
 
 ## Requirements
 
@@ -35,30 +41,35 @@ New Stairs is a Timberborn mod with nine stairs that stack: every piece ends whe
 
 ## How it works
 
-This describes version 0.1.1.2.
+This describes version 0.1.3.2.
 
 - **Ways:** each building lists its ways in its building file, like the game's own stairs. The game closes the ways of a building when another one stands on it, so every piece repeats the ways of its floor on its top floor. That is why stacks stay connected.
 - **Walking line:** the mod adds a path transformer that replaces the straight line between two levels with the line over the steps. A beaver that gets a new route in the middle of a climb goes on from the step it stands on.
 - **Cost:** the route cost of a flight is the length of the line over its steps, so beavers compare it fairly with other ways.
-- **Railings and roofs:** the parts that would block the next flight are separate models that are switched off while stairs stand on top.
+- **Railings and roofs:** each side of a floor has its own railing models. The mod shows the ones where no path joins. The roof is a separate model that is switched off while stairs stand on top.
+- **Path line:** the game draws a straight line for each district. On the stairs the mod draws it again over the steps, only while the line is shown and only when the game marks it as changed.
+- **First step:** a trodden path leads to the foot of the stairs, made from the game's own path models.
+- **Railings at paths:** the mod adds a marker to the game's path, so that a path at the top of the stairs opens their railing.
+- **No patches:** the mod does not use Harmony, and does no work per tick.
 - **Decorations:** a trunk stands where four tiles meet, and the game places only on tiles. The mod moves the decoration to the middle and shows it at three quarters of its size.
 - **What may stand on top:** stairs, paths and that one decoration, not houses. It is checked for new buildings only and never removes anything from a save.
-- **Toolbar:** the stairs have a group of their own. With Better Toolbar they stay in the Paths group, under a filter.
+- **Toolbar:** the stairs have a group of their own. When your mods add more groups than fit on the screen, the main bar gets a second row. With Better Toolbar they stay in the Paths group, under a filter.
 
-![Gallery and Grand Stairs](pictures/03-gallery-grand.jpg)
+![Gallery and Grand Stairs](pictures/04-gallery-grand.jpg)
 
-![Trunk and Drum Stairs](pictures/04-trunk-drum.jpg)
+![Trunk and Drum Stairs, with leaves, a lid or your own decoration](pictures/05-trunk-drum.jpg)
 
-![Leaves, a lid or your own decoration on top](pictures/05-decoration.jpg)
+![The railing opens where stairs join](pictures/06-railing.jpg)
 
-![The toolbar buttons](pictures/06-toolbar.jpg)
+![The toolbar buttons](pictures/07-toolbar.jpg)
 
 ## Removing the mod
 
-Save once with the mod, then remove it. The save still loads. Single stairs become platforms with the game's own stairs, so beavers can get down. Stacks and the tall Trunk and Drum Stairs become platforms without steps, so bring your beavers down first, or build stairs for the ones left up there. Put the mod back before you save again and your stairs return. Construction sites are not replaced. How it works is in [removal/](removal).
+Save once with the mod, then remove it. The save still loads. Single stairs become platforms with the game's own stairs, so beavers can get down. Stacks and the tall Trunk and Drum Stairs become platforms without steps, so bring your beavers down first, or build stairs for the ones left up there. Put the mod back before you save again and your stairs return. Construction sites are not replaced, but what stands on an unfinished stairs stays in your town. How it works is in [removal/](removal).
 
 ## Known limits
 
+- The Stair House has one door, at its front. On top of other stairs, turn it until the door is where the steps below come out.
 - Press F to mirror a piece. Turn every second Corner Stairs one half round when you stack them.
 - The effect on FPS was not measured.
 
@@ -84,7 +95,7 @@ Post in the Discussions tab of the [Workshop page](https://steamcommunity.com/sh
 
 ## About
 
-- Version described: 0.1.1.2. The version history is in the Workshop page's Change Notes.
+- Version described: 0.1.3.2. The version history is in the Workshop page's Change Notes.
 - Made with the help of AI: AI tools were used to write, test and document this mod.
 - Licence: [MIT](LICENSE). You may reuse and change this code if you keep the copyright notice. It covers this repository only, not the game or other mods.
 - This is a fan-made mod. It is not made or endorsed by Mechanistry.

@@ -72,7 +72,39 @@ namespace SafeRemoval
 
         private WorldRewriter CreateRewriter(string factionId)
         {
-            return new WorldRewriter(Key, StandInMap.ReadEmbedded(factionId), GetSurroundings);
+            return new WorldRewriter(Key, StandInMap.ReadEmbedded(factionId), GetSurroundings, GetScrapRuins);
+        }
+
+        private ScrapRuins GetScrapRuins(IReadOnlyDictionary<Guid, int> scrapById)
+        {
+            var ruins = scrapById.Keys.ToDictionary(id => _entityRegistry.GetEntity(id).GetComponent<BlockObject>());
+            // A ruin that carries a building has to stay as a carrier, and so do the ruins below it.
+            var carrying = new HashSet<BlockObject>();
+            var toCheck = new Queue<BlockObject>(ruins.Keys.Where(ruin => GetObjectsOn(ruin).Any(other => !ruins.ContainsKey(other))));
+            while (toCheck.Count > 0)
+            {
+                var ruin = toCheck.Dequeue();
+                if (!carrying.Add(ruin)) continue;
+                foreach (var tile in ruin.PositionedBlocks.GetFoundationCoordinates())
+                {
+                    foreach (var below in _blockService.GetObjectsAt(tile + Vector3Int.back))
+                    {
+                        if (ruins.ContainsKey(below) && below.PositionedBlocks.HasStackableBlockAt(tile + Vector3Int.back)) toCheck.Enqueue(below);
+                    }
+                }
+            }
+
+            var pieces = ruins.Where(ruin => !carrying.Contains(ruin.Key)).Select(ruin => new ScrapPiece(
+                ruin.Key.PositionedBlocks.GetOccupiedCoordinates().ToList(), ruin.Key.PositionedBlocks.GetFoundationCoordinates().ToList(),
+                scrapById[ruin.Value])).ToList();
+            var columns = ScrapColumns.Plan(pieces, cell => _blockService.GetObjectsAt(cell).All(other => ruins.ContainsKey(other) && !carrying.Contains(other)));
+            return new ScrapRuins(columns, carrying.Select(ruin => ruins[ruin]).ToHashSet());
+        }
+
+        private IEnumerable<BlockObject> GetObjectsOn(BlockObject building)
+        {
+            return building.PositionedBlocks.GetOccupiedStackableBlocks()
+                .SelectMany(block => _blockService.GetStackedObjectsWithUndergroundAt(block.Coordinates.Above())).Where(other => other != building);
         }
 
         private Surroundings GetSurroundings(Guid entityId)
@@ -81,10 +113,9 @@ namespace SafeRemoval
             var blocks = building.PositionedBlocks;
             return new Surroundings(
                 blocks.GetOccupiedCoordinates().Any(cell => HasOther(_blockService.GetObjectsAt(cell), building)),
-                blocks.GetOccupiedStackableBlocks().Any(block =>
-                    HasOther(_blockService.GetStackedObjectsWithUndergroundAt(block.Coordinates.Above()), building) ||
-                    // Something held from the side also takes the room that a stairs needs above its tile.
-                    HasOther(_blockService.GetObjectsAt(block.Coordinates.Above()), building)));
+                blocks.GetOccupiedStackableBlocks().Any(block => HasOther(_blockService.GetStackedObjectsWithUndergroundAt(block.Coordinates.Above()), building)),
+                blocks.GetOccupiedStackableBlocks().Any(block => _blockService.GetObjectsAt(block.Coordinates).Any(other => other != building && other.PositionedBlocks.HasStackableBlockAt(block.Coordinates))),
+                blocks.GetOccupiedStackableBlocks().Any(block => HasOther(_blockService.GetObjectsAt(block.Coordinates.Above()), building)));
         }
 
         private static bool HasOther(IEnumerable<BlockObject> objects, BlockObject building)

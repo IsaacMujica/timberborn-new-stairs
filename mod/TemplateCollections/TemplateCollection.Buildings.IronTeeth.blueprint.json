@@ -9,8 +9,10 @@
       "Buildings/NewStairs/GalleryStairs/GalleryStairs.IronTeeth.blueprint",
       "Buildings/NewStairs/GrandStairs/GrandStairs.IronTeeth.blueprint",
       "Buildings/NewStairs/SmallTrunkStairs/SmallTrunkStairs.IronTeeth.blueprint",
+      "Buildings/NewStairs/PlainTrunkStairs/PlainTrunkStairs.IronTeeth.blueprint",
       "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.blueprint",
-      "Buildings/NewStairs/StairHouse/StairHouse.IronTeeth.blueprint"
+      "Buildings/NewStairs/StairHouse/StairHouse.IronTeeth.blueprint",
+      "Buildings/NewStairs/NewStairsRailing/NewStairsRailing.IronTeeth.blueprint"
     ]
   }
 }

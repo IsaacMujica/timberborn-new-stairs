@@ -80,6 +80,32 @@
               "Z": 0
             },
             "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
               "X": 1,
               "Y": 0,
               "Z": 0
@@ -119,6 +145,32 @@
               "Z": 1
             },
             "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
               "X": 1,
               "Y": 0,
               "Z": 1
@@ -158,6 +210,32 @@
               "Z": 2
             },
             "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 2
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 2
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
+              "Z": 2
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 2
+            },
+            "End": {
               "X": 1,
               "Y": 0,
               "Z": 2
@@ -186,6 +264,32 @@
             "End": {
               "X": 1,
               "Y": -1,
+              "Z": 3
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 3
+            },
+            "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 3
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 1,
+              "Y": 0,
+              "Z": 3
+            },
+            "End": {
+              "X": 2,
+              "Y": 0,
               "Z": 3
             },
             "IsTwoWay": false
@@ -557,7 +661,7 @@
   },
   "PlaceableBlockObjectSpec": {
     "ToolGroupId": "Paths",
-    "ToolOrder": 38,
+    "ToolOrder": 39,
     "ToolShape": "Square",
     "Layout": "Single",
     "CustomPivot": {
@@ -997,11 +1101,283 @@
         }
       }
     ],
-    "IsLast": false
+    "IsLast": false,
+    "Rails": [
+      {
+        "Part": "#RailFront000",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront100",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft000",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight100",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront001",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront101",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft001",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight101",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront002",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 2
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront102",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 2
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft002",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 2
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight102",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 2
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront003",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 3
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront103",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 3
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft003",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 3
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight103",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 3
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      }
+    ],
+    "Grounds": [
+      {
+        "Models": "#Ground00-",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Inside": [
+          {
+            "X": 1,
+            "Y": 0,
+            "Z": 0
+          },
+          {
+            "X": 0,
+            "Y": 1,
+            "Z": 0
+          }
+        ],
+        "Outside": [
+          {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          },
+          {
+            "X": -1,
+            "Y": 0,
+            "Z": 0
+          }
+        ]
+      },
+      {
+        "Models": "#Ground10-",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Inside": [
+          {
+            "X": -1,
+            "Y": 0,
+            "Z": 0
+          }
+        ],
+        "Outside": [
+          {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          },
+          {
+            "X": 1,
+            "Y": 0,
+            "Z": 0
+          }
+        ]
+      }
+    ]
   },
   "ConstructionSiteProgressVisualizerSpec": {
     "ProgressThresholds": [
-      0.0
+      0.0,
+      0.3
     ]
   },
   "Children": {
@@ -1034,6 +1410,146 @@
           "TimbermeshSpec": {
             "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.Top.Model"
           }
+        },
+        "#RailFront000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront000.Model"
+          }
+        },
+        "#RailFront100": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront100.Model"
+          }
+        },
+        "#RailLeft000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailLeft000.Model"
+          }
+        },
+        "#RailRight100": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailRight100.Model"
+          }
+        },
+        "#RailFront001": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront001.Model"
+          }
+        },
+        "#RailFront101": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront101.Model"
+          }
+        },
+        "#RailLeft001": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailLeft001.Model"
+          }
+        },
+        "#RailRight101": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailRight101.Model"
+          }
+        },
+        "#RailFront002": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront002.Model"
+          }
+        },
+        "#RailFront102": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront102.Model"
+          }
+        },
+        "#RailLeft002": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailLeft002.Model"
+          }
+        },
+        "#RailRight102": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailRight102.Model"
+          }
+        },
+        "#RailFront003": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront003.Model"
+          }
+        },
+        "#RailFront103": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailFront103.Model"
+          }
+        },
+        "#RailLeft003": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailLeft003.Model"
+          }
+        },
+        "#RailRight103": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.RailRight103.Model"
+          }
+        },
+        "#Ground00-0000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0000.Model"
+          }
+        },
+        "#Ground00-0010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0010.Model"
+          }
+        },
+        "#Ground00-0011": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0011.Model"
+          }
+        },
+        "#Ground00-0111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0111.Model"
+          }
+        },
+        "#Ground00-1010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1010.Model"
+          }
+        },
+        "#Ground00-1111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1111.Model"
+          }
+        },
+        "#Ground10-0000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0000.Model"
+          }
+        },
+        "#Ground10-0010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0010.Model"
+          }
+        },
+        "#Ground10-0011": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0011.Model"
+          }
+        },
+        "#Ground10-0111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0111.Model"
+          }
+        },
+        "#Ground10-1010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1010.Model"
+          }
+        },
+        "#Ground10-1111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1111.Model"
+          }
         }
       }
     },
@@ -1045,6 +1561,29 @@
         "ConstructionStage0": {
           "TimbermeshSpec": {
             "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.0,
+                  "Y": 1.5,
+                  "Z": 1.0
+                },
+                "Size": {
+                  "X": 1.9,
+                  "Y": 3.0,
+                  "Z": 1.9
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        },
+        "ConstructionStage1": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/TrunkStairs/TrunkStairs.IronTeeth.ConstructionStage1.Model"
           },
           "CollidersSpec": {
             "BoxColliders": [

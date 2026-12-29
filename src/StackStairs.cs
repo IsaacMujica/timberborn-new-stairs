@@ -2,31 +2,39 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Timberborn.BaseComponentSystem;
+using Timberborn.BlockObjectModelSystem;
 using Timberborn.BlockSystem;
 using UnityEngine;
 
 namespace NewStairs
 {
     /// <summary>A piece of our stairs: tells the map how to walk on it, and wears its top railing or roof only while no stairs stand on it.</summary>
-    public sealed class StackStairs : BaseComponent, IAwakableComponent, IFinishedStateListener
+    public sealed class StackStairs : BaseComponent, IAwakableComponent, IFinishedStateListener, IModelUpdater
     {
         private const string TopName = "#Top";
         private const string CrownName = "#Crown";
 
         private readonly StairsMap _map;
         private readonly IBlockService _blocks;
+        private readonly FloorModels.Factory _floorFactory;
+        private readonly PathRefresher _paths;
+        private FloorModels _floors;
         private StackStairsSpec _spec;
         private BlockObject _blockObject;
         private GameObject _top;
         private GameObject _crown;
 
-        public StackStairs(StairsMap map, IBlockService blocks)
+        public StackStairs(StairsMap map, IBlockService blocks, FloorModels.Factory floorFactory, PathRefresher paths)
         {
             _map = map;
             _blocks = blocks;
+            _floorFactory = floorFactory;
+            _paths = paths;
         }
 
         public bool IsLast => _spec.IsLast;
+        public bool IsPlaced => _blockObject.Positioned;
+        public bool IsFinished => _blockObject.IsFinished;
 
         public Vector3Int[] Tiles { get; private set; } = Array.Empty<Vector3Int>();
         public Flight[] Flights { get; private set; } = Array.Empty<Flight>();
@@ -36,20 +44,49 @@ namespace NewStairs
         {
             _spec = GetComponent<StackStairsSpec>();
             _blockObject = GetComponent<BlockObject>();
+            _floors = _floorFactory.Create(_spec, _blockObject, name => Find(Transform, name));
         }
 
         public void OnEnterFinishedState()
+        {
+            Measure();
+            _map.Add(this);
+            ShowCrown();
+            UpdateModel();
+        }
+
+        public void OnExitFinishedState()
+        {
+            _map.Remove(this);
+            foreach (var beside in _floors.TilesBesideTop())
+            {
+                _paths.Add(beside);
+            }
+        }
+
+        /// <summary>The game asks for this whenever something changes around the piece or the ways on it do.</summary>
+        public void UpdateModel()
+        {
+            if (!IsPlaced || !IsFinished)
+            {
+                return;
+            }
+            _floors.Update();
+            foreach (var beside in _floors.TilesBesideTop())
+            {
+                _paths.Refresh(beside);
+            }
+        }
+
+        /// <summary>Works out where the piece stands in the world. A finished one never moves again.</summary>
+        public void Measure()
         {
             Tiles = _blockObject.PositionedBlocks.GetAllBlocks().Select(block => block.Coordinates).ToArray();
             Flights = _spec.Flights.Select(flight => new Flight(_blockObject.TransformCoordinates(flight.Bottom),
                                                                 _blockObject.TransformCoordinates(flight.Top),
                                                                 flight.Steps.Select(ToWorld).ToArray())).ToArray();
             Places = _spec.Places.ToDictionary(place => _blockObject.TransformCoordinates(place.Tile), place => ToWorld(place.Position));
-            _map.Add(this);
-            ShowCrown();
         }
-
-        public void OnExitFinishedState() => _map.Remove(this);
 
         /// <summary>The railing across the steps, and the roof, are in the way of the next flight.</summary>
         public void ShowTop(Func<Vector3Int, StackStairs> pieceAt)

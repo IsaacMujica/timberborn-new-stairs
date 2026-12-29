@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Game DLLs are referenced in place (Private=false); nothing from the game is copied into the package. -->
+  <!-- New Stairs. Game DLLs are referenced in place (Private=false); nothing from the game is copied into the package. -->
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
-    <Version>0.1.1.2</Version>
+    <Version>0.1.3.2</Version>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Nullable>disable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -14,7 +14,7 @@
   <ItemGroup>
     <Compile Include="src/**/*.cs" />
     <EmbeddedResource Include="src/ToolbarGroup.txt" LogicalName="ToolbarGroup.txt" />
-    <GameReference Include="UnityEngine.CoreModule;Bindito.Core;System.Collections.Immutable;Timberborn.BaseComponentSystem;Timberborn.BlockSystem;Timberborn.BlueprintSystem;Timberborn.Common;Timberborn.Coordinates;Timberborn.EntitySystem;Timberborn.Localization;Timberborn.Navigation;Timberborn.PathSystem;Timberborn.SingletonSystem;Timberborn.TemplateInstantiation;Timberborn.TransformControl" />
+    <GameReference Include="UnityEngine.CoreModule;Bindito.Core;System.Collections.Immutable;Timberborn.AssetSystem;Timberborn.BaseComponentSystem;Timberborn.BlockObjectModelSystem;Timberborn.BlockSystem;Timberborn.BlueprintSystem;Timberborn.BuildingsNavigation;Timberborn.Common;Timberborn.Coordinates;Timberborn.EntitySystem;Timberborn.FactionSystem;Timberborn.GameDistricts;Timberborn.GameFactionSystem;Timberborn.LevelVisibilitySystem;Timberborn.Localization;Timberborn.Navigation;Timberborn.PathSystem;Timberborn.SingletonSystem;Timberborn.TemplateInstantiation;Timberborn.TerrainSystem;Timberborn.ToolButtonSystem;Timberborn.TransformControl;UnityEngine.UIElementsModule" />
     <Reference Include="@(GameReference)" HintPath="$(TimberbornManagedDirectory)/%(Identity).dll" Private="false" />
   </ItemGroup>
 </Project>

@@ -13,7 +13,11 @@ GrandStairs.Folktails
 GrandStairs.IronTeeth
 SmallTrunkStairs.Folktails
 SmallTrunkStairs.IronTeeth
+PlainTrunkStairs.Folktails
+PlainTrunkStairs.IronTeeth
 TrunkStairs.Folktails
 TrunkStairs.IronTeeth
 StairHouse.Folktails
 StairHouse.IronTeeth
+NewStairsRailing.Folktails
+NewStairsRailing.IronTeeth

@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- Built once per mod: pass -p:AssemblyName=NewStairs.SafeRemoval and -p:StandInMap=<map file>. Game DLLs are referenced in place, never copied. -->
+  <!-- Built once per mod: pass -p:AssemblyName=<Mod>.SafeRemoval and -p:StandInMap=<map file>. Game DLLs are referenced in place, never copied. -->
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>

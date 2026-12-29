@@ -89,6 +89,32 @@
               "Z": 0
             },
             "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
+              "X": 3,
+              "Y": 0,
+              "Z": 0
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "End": {
               "X": 1,
               "Y": 0,
               "Z": 0
@@ -143,6 +169,32 @@
             "End": {
               "X": 2,
               "Y": -1,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 0,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": -1,
+              "Y": 0,
+              "Z": 1
+            },
+            "IsTwoWay": false
+          },
+          {
+            "Start": {
+              "X": 2,
+              "Y": 0,
+              "Z": 1
+            },
+            "End": {
+              "X": 3,
+              "Y": 0,
               "Z": 1
             },
             "IsTwoWay": false
@@ -674,11 +726,232 @@
       }
     ],
     "Decorations": [],
-    "IsLast": false
+    "IsLast": false,
+    "Rails": [
+      {
+        "Part": "#RailFront000",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront100",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront200",
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft000",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight200",
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 0
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront001",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront101",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailFront201",
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 0,
+          "Y": -1,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailLeft001",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": -1,
+          "Y": 0,
+          "Z": 0
+        }
+      },
+      {
+        "Part": "#RailRight201",
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 1
+        },
+        "Side": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        }
+      }
+    ],
+    "Grounds": [
+      {
+        "Models": "#Ground00-",
+        "Tile": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Inside": [
+          {
+            "X": 1,
+            "Y": 0,
+            "Z": 0
+          }
+        ],
+        "Outside": [
+          {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          },
+          {
+            "X": -1,
+            "Y": 0,
+            "Z": 0
+          }
+        ]
+      },
+      {
+        "Models": "#Ground10-",
+        "Tile": {
+          "X": 1,
+          "Y": 0,
+          "Z": 0
+        },
+        "Inside": [
+          {
+            "X": 1,
+            "Y": 0,
+            "Z": 0
+          },
+          {
+            "X": -1,
+            "Y": 0,
+            "Z": 0
+          },
+          {
+            "X": 0,
+            "Y": 1,
+            "Z": 0
+          }
+        ],
+        "Outside": [
+          {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          }
+        ]
+      },
+      {
+        "Models": "#Ground20-",
+        "Tile": {
+          "X": 2,
+          "Y": 0,
+          "Z": 0
+        },
+        "Inside": [
+          {
+            "X": -1,
+            "Y": 0,
+            "Z": 0
+          }
+        ],
+        "Outside": [
+          {
+            "X": 0,
+            "Y": -1,
+            "Z": 0
+          },
+          {
+            "X": 1,
+            "Y": 0,
+            "Z": 0
+          }
+        ]
+      }
+    ]
   },
   "ConstructionSiteProgressVisualizerSpec": {
     "ProgressThresholds": [
-      0.0
+      0.0,
+      0.3
     ]
   },
   "Children": {
@@ -711,6 +984,146 @@
           "TimbermeshSpec": {
             "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.Top.Model"
           }
+        },
+        "#RailFront000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront000.Model"
+          }
+        },
+        "#RailFront100": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront100.Model"
+          }
+        },
+        "#RailFront200": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront200.Model"
+          }
+        },
+        "#RailLeft000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailLeft000.Model"
+          }
+        },
+        "#RailRight200": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailRight200.Model"
+          }
+        },
+        "#RailFront001": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront001.Model"
+          }
+        },
+        "#RailFront101": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront101.Model"
+          }
+        },
+        "#RailFront201": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailFront201.Model"
+          }
+        },
+        "#RailLeft001": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailLeft001.Model"
+          }
+        },
+        "#RailRight201": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.RailRight201.Model"
+          }
+        },
+        "#Ground00-0000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0000.Model"
+          }
+        },
+        "#Ground00-0010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0010.Model"
+          }
+        },
+        "#Ground00-0011": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0011.Model"
+          }
+        },
+        "#Ground00-0111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0111.Model"
+          }
+        },
+        "#Ground00-1010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1010.Model"
+          }
+        },
+        "#Ground00-1111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1111.Model"
+          }
+        },
+        "#Ground10-0000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0000.Model"
+          }
+        },
+        "#Ground10-0010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0010.Model"
+          }
+        },
+        "#Ground10-0011": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0011.Model"
+          }
+        },
+        "#Ground10-0111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0111.Model"
+          }
+        },
+        "#Ground10-1010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1010.Model"
+          }
+        },
+        "#Ground10-1111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1111.Model"
+          }
+        },
+        "#Ground20-0000": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0000.Model"
+          }
+        },
+        "#Ground20-0010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0010.Model"
+          }
+        },
+        "#Ground20-0011": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0011.Model"
+          }
+        },
+        "#Ground20-0111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath0111.Model"
+          }
+        },
+        "#Ground20-1010": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1010.Model"
+          }
+        },
+        "#Ground20-1111": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/Paths/Path/DirtPath1111.Model"
+          }
         }
       }
     },
@@ -722,6 +1135,29 @@
         "ConstructionStage0": {
           "TimbermeshSpec": {
             "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 1.5,
+                  "Y": 0.5,
+                  "Z": 1.5
+                },
+                "Size": {
+                  "X": 2.9,
+                  "Y": 1.0,
+                  "Z": 2.9
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        },
+        "ConstructionStage1": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/NewStairs/GrandStairs/GrandStairs.Folktails.ConstructionStage1.Model"
           },
           "CollidersSpec": {
             "BoxColliders": [
